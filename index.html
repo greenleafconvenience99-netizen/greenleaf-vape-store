@@ -2,111 +2,230 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>GreenLeaf Vape Store</title>
+<title>Greenleaf Vape Store | Toronto</title>
 
 <style>
 
-body {
+* {
     margin:0;
-    font-family:Arial,sans-serif;
-    background:#111;
-    color:white;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background:#ffffff;
+    color:#222;
 }
 
 
-/* AGE POPUP */
+/* AGE VERIFICATION */
 
 #agePopup {
     position:fixed;
     width:100%;
     height:100%;
-    background:white;
-    top:0;
-    left:0;
+    background:#ffffff;
     display:flex;
     justify-content:center;
     align-items:center;
-    z-index:1000;
+    z-index:9999;
 }
 
 
-.popup-box {
-    width:420px;
+.age-box {
     text-align:center;
-    color:#333;
+    max-width:420px;
+    padding:30px;
 }
 
 
-.logo {
-    width:280px;
-    margin-bottom:40px;
+.age-logo {
+    font-size:42px;
+    color:#1b5e20;
+    font-weight:bold;
+    margin-bottom:25px;
 }
 
 
-.age-text {
-    font-size:18px;
-    line-height:1.5;
+.age-box h2 {
+    font-size:26px;
+    margin-bottom:15px;
 }
 
 
-.buttons {
-    display:flex;
-    gap:25px;
-    justify-content:center;
+.age-box p {
+    color:#555;
+    line-height:1.6;
+}
+
+
+.age-buttons {
     margin-top:30px;
 }
 
 
-.buttons button {
-    width:180px;
-    height:50px;
-    background:white;
-    border:1px solid #999;
-    font-size:16px;
+.age-buttons button {
+
+    width:160px;
+    padding:14px;
+    margin:10px;
+    border-radius:5px;
     cursor:pointer;
+    font-size:16px;
+
 }
 
 
-.terms {
-    margin-top:35px;
-    font-size:13px;
-    color:#777;
+.enter {
+    background:#2e7d32;
+    color:white;
+    border:none;
+}
+
+
+.exit {
+    background:white;
+    border:1px solid #aaa;
 }
 
 
 
-/* WEBSITE */
+/* NAVIGATION */
 
 header {
-    background:#1b5e20;
-    padding:25px;
-    text-align:center;
+
+    background:white;
+    border-bottom:1px solid #ddd;
+    padding:20px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
 }
 
+
+.logo {
+
+    color:#1b5e20;
+    font-size:28px;
+    font-weight:bold;
+
+}
+
+
+nav a {
+
+    text-decoration:none;
+    color:#333;
+    margin-left:25px;
+
+}
+
+
+nav a:hover {
+
+    color:#1b5e20;
+
+}
+
+
+
+/* HERO */
 
 .hero {
+
+    background:#f3f8f3;
+    padding:80px 8%;
     text-align:center;
-    padding:50px;
+
 }
 
 
-.products {
+.hero h1 {
+
+    font-size:48px;
+    color:#1b5e20;
+    margin-bottom:20px;
+
+}
+
+
+.hero p {
+
+    font-size:20px;
+    color:#555;
+
+}
+
+
+.hero button {
+
+    margin-top:30px;
+    padding:15px 35px;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:17px;
+
+}
+
+
+
+/* SECTIONS */
+
+section {
+
+    padding:60px 8%;
+
+}
+
+
+.section-title {
+
+    text-align:center;
+    font-size:32px;
+    color:#1b5e20;
+    margin-bottom:30px;
+
+}
+
+
+
+.info-grid {
+
     display:flex;
     justify-content:center;
-    gap:20px;
+    gap:25px;
+    flex-wrap:wrap;
+
 }
 
 
-.card {
-    background:#222;
-    padding:25px;
-    width:250px;
-    text-align:center;
+.info-card {
+
+    width:280px;
+    padding:30px;
     border-radius:10px;
+    background:#f8f8f8;
+    text-align:center;
+
 }
+
+
+.info-card h3 {
+
+    color:#1b5e20;
+    margin-bottom:15px;
+
+}
+
 
 </style>
 
@@ -116,91 +235,334 @@ header {
 <body>
 
 
-<!-- AGE VERIFICATION -->
+<!-- AGE CHECK -->
 
 <div id="agePopup">
 
-<div class="popup-box">
+<div class="age-box">
 
-<h1>🌿 GreenLeaf</h1>
+<div class="age-logo">
+🌿 Greenleaf
+</div>
 
-<p class="age-text">
-Please verify your age to enter, you must be 19 or over to enter this website.
+
+<h2>Are you 19 years of age or older?</h2>
+
+
+<p>
+You must be 19+ to enter this website.
+By entering, you confirm that you meet the legal age requirement.
 </p>
 
 
-<div class="buttons">
+<div class="age-buttons">
 
-<button onclick="yesAge()">Yes</button>
+<button class="enter" onclick="enterSite()">
+Yes, Enter
+</button>
 
-<button onclick="noAge()">No</button>
+
+<button class="exit" onclick="exitSite()">
+No
+</button>
+
+</div>
+
+
+</div>
 
 </div>
 
 
-<p class="terms">
-By entering this site you are agreeing to the Terms of Use and Privacy Policy.
-</p>
 
-
-</div>
-
-</div>
-
+<!-- HEADER -->
 
 
 <header>
 
-<h1>GreenLeaf Vape Store</h1>
+<div class="logo">
+Greenleaf Vape Store
+</div>
+
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#location">Location</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
 
 </header>
 
 
 
-<section class="hero">
+<!-- HERO -->
 
-<h2>Premium Vape Products</h2>
 
-<p>Quality products and accessories.</p>
+<div class="hero">
+
+<h1>
+Toronto's Greenleaf Vape Store
+</h1>
+
+
+<p>
+Visit us at 220 Gerrard St E, Toronto, ON
+</p>
+
+
+<button>
+Visit Store
+</button>
+
+
+</div>
+
+
+
+<!-- ABOUT -->
+
+
+<section id="about">
+
+
+<h2 class="section-title">
+About Greenleaf
+</h2>
+
+
+<div class="info-grid">
+
+
+<div class="info-card">
+
+<h3>
+Local Store
+</h3>
+
+<p>
+Serving customers in Toronto with friendly in-store service.
+</p>
+
+</div>
+
+
+
+<div class="info-card">
+
+<h3>
+Store Hours
+</h3>
+
+<p>
+Monday - Sunday<br>
+9:00 AM - 10:00 PM
+</p>
+
+</div>
+
+
+
+<div class="info-card">
+
+<h3>
+Location
+</h3>
+
+<p>
+220 Gerrard St E<br>
+Toronto, ON M5A 2E6
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+<!-- LOCATION -->
+
+<section id="location">
+
+<h2 class="section-title">
+Find Us
+</h2>
+
+
+<div class="info-grid">
+
+<div class="info-card">
+
+<h3>
+📍 Address
+</h3>
+
+<p>
+Greenleaf Vape Store<br>
+220 Gerrard St E<br>
+Toronto, ON M5A 2E6
+</p>
+
+
+<br>
+
+<a href="https://www.google.com/maps/search/?api=1&query=220+Gerrard+St+E+Toronto+ON+M5A+2E6"
+target="_blank">
+
+<button style="
+padding:12px 25px;
+background:#2e7d32;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+">
+Get Directions
+</button>
+
+</a>
+
+
+</div>
+
+
+
+<div class="info-card">
+
+<h3>
+🕘 Hours
+</h3>
+
+<p>
+Monday - Sunday
+<br>
+9:00 AM - 10:00 PM
+</p>
+
+</div>
+
+
+</div>
+
 
 </section>
 
 
 
-<section class="products">
 
-<div class="card">
-<h3>Vape Devices</h3>
-<p>Premium devices</p>
+<!-- CONTACT -->
+
+<section id="contact">
+
+
+<h2 class="section-title">
+Contact Greenleaf
+</h2>
+
+
+<div class="info-grid">
+
+
+<div class="info-card">
+
+<h3>
+Visit Our Store
+</h3>
+
+<p>
+220 Gerrard St E<br>
+Toronto, Ontario
+</p>
+
 </div>
 
 
-<div class="card">
-<h3>Accessories</h3>
-<p>Latest accessories</p>
+
+<div class="info-card">
+
+<h3>
+Customer Service
+</h3>
+
+<p>
+For store questions, please visit us during business hours.
+</p>
+
+</div>
+
+
 </div>
 
 
 </section>
+
+
+
+
+<!-- FOOTER -->
+
+<footer style="
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:30px;
+">
+
+
+<h3>
+🌿 Greenleaf Vape Store
+</h3>
+
+
+<p>
+220 Gerrard St E, Toronto, ON M5A 2E6
+</p>
+
+
+<p>
+Open Daily: 9:00 AM - 10:00 PM
+</p>
+
+
+<br>
+
+
+<p style="font-size:13px;">
+
+Must be 19+ to enter.
+<br>
+© 2026 Greenleaf Vape Store.
+</p>
+
+
+</footer>
+
 
 
 
 <script>
 
-function yesAge(){
+
+function enterSite(){
 
 document.getElementById("agePopup").style.display="none";
 
-localStorage.setItem("ageVerified","yes");
+localStorage.setItem("ageVerified","true");
 
 }
 
 
-function noAge(){
+
+function exitSite(){
 
 window.location.href="https://www.google.com";
 
 }
+
 
 
 window.onload=function(){
@@ -213,7 +575,10 @@ document.getElementById("agePopup").style.display="none";
 
 }
 
+
+
 </script>
+
 
 
 </body>
