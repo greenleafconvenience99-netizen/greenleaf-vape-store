@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GreenLeaf Vape Store</title>
+
+<style>
+
+body {
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:white;
+}
+
+
+/* AGE POPUP */
+
+#agePopup {
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:white;
+    top:0;
+    left:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+}
+
+
+.popup-box {
+    width:420px;
+    text-align:center;
+    color:#333;
+}
+
+
+.logo {
+    width:280px;
+    margin-bottom:40px;
+}
+
+
+.age-text {
+    font-size:18px;
+    line-height:1.5;
+}
+
+
+.buttons {
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    margin-top:30px;
+}
+
+
+.buttons button {
+    width:180px;
+    height:50px;
+    background:white;
+    border:1px solid #999;
+    font-size:16px;
+    cursor:pointer;
+}
+
+
+.terms {
+    margin-top:35px;
+    font-size:13px;
+    color:#777;
+}
+
+
+
+/* WEBSITE */
+
+header {
+    background:#1b5e20;
+    padding:25px;
+    text-align:center;
+}
+
+
+.hero {
+    text-align:center;
+    padding:50px;
+}
+
+
+.products {
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+
+.card {
+    background:#222;
+    padding:25px;
+    width:250px;
+    text-align:center;
+    border-radius:10px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- AGE VERIFICATION -->
+
+<div id="agePopup">
+
+<div class="popup-box">
+
+<h1>🌿 GreenLeaf</h1>
+
+<p class="age-text">
+Please verify your age to enter, you must be 19 or over to enter this website.
+</p>
+
+
+<div class="buttons">
+
+<button onclick="yesAge()">Yes</button>
+
+<button onclick="noAge()">No</button>
+
+</div>
+
+
+<p class="terms">
+By entering this site you are agreeing to the Terms of Use and Privacy Policy.
+</p>
+
+
+</div>
+
+</div>
+
+
+
+<header>
+
+<h1>GreenLeaf Vape Store</h1>
+
+</header>
+
+
+
+<section class="hero">
+
+<h2>Premium Vape Products</h2>
+
+<p>Quality products and accessories.</p>
+
+</section>
+
+
+
+<section class="products">
+
+<div class="card">
+<h3>Vape Devices</h3>
+<p>Premium devices</p>
+</div>
+
+
+<div class="card">
+<h3>Accessories</h3>
+<p>Latest accessories</p>
+</div>
+
+
+</section>
+
+
+
+<script>
+
+function yesAge(){
+
+document.getElementById("agePopup").style.display="none";
+
+localStorage.setItem("ageVerified","yes");
+
+}
+
+
+function noAge(){
+
+window.location.href="https://www.google.com";
+
+}
+
+
+window.onload=function(){
+
+if(localStorage.getItem("ageVerified")){
+
+document.getElementById("agePopup").style.display="none";
+
+}
+
+}
+
+</script>
+
+
+</body>
+
+</html>
