@@ -22,75 +22,93 @@ body {
     color:#222;
 }
 
-
 /* AGE VERIFICATION */
 
 #agePopup {
+
     position:fixed;
+    top:0;
+    left:0;
     width:100%;
     height:100%;
-    background:#ffffff;
+    background:white;
     display:flex;
     justify-content:center;
     align-items:center;
     z-index:9999;
+
 }
 
 
 .age-box {
+
     text-align:center;
-    max-width:420px;
+    max-width:450px;
     padding:30px;
+
 }
 
 
 .age-logo {
-    font-size:42px;
+
+    font-size:55px;
     color:#1b5e20;
     font-weight:bold;
-    margin-bottom:25px;
+    margin-bottom:30px;
+
 }
 
 
 .age-box h2 {
-    font-size:26px;
-    margin-bottom:15px;
+
+    font-size:32px;
+    margin-bottom:20px;
+
 }
 
 
 .age-box p {
+
+    font-size:18px;
     color:#555;
-    line-height:1.6;
+
 }
 
 
 .age-buttons {
-    margin-top:30px;
+
+    margin-top:35px;
+
 }
 
 
 .age-buttons button {
 
-    width:160px;
-    padding:14px;
-    margin:10px;
-    border-radius:5px;
+    width:80%;
+    padding:18px;
+    margin:12px;
+    border-radius:8px;
+    font-size:20px;
     cursor:pointer;
-    font-size:16px;
 
 }
 
 
 .enter {
+
     background:#2e7d32;
     color:white;
     border:none;
+
 }
 
 
 .exit {
+
     background:white;
-    border:1px solid #aaa;
+    color:#222;
+    border:2px solid #ccc;
+
 }
 
 
@@ -100,12 +118,16 @@ body {
 header {
 
     background:white;
-    border-bottom:1px solid #ddd;
-    padding:20px 8%;
+    border-bottom:1px solid #e5e5e5;
+    padding:18px 6%;
 
     display:flex;
     justify-content:space-between;
     align-items:center;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
 
 }
 
@@ -113,8 +135,9 @@ header {
 .logo {
 
     color:#1b5e20;
-    font-size:28px;
+    font-size:30px;
     font-weight:bold;
+    letter-spacing:1px;
 
 }
 
@@ -123,14 +146,16 @@ nav a {
 
     text-decoration:none;
     color:#333;
-    margin-left:25px;
+    margin-left:22px;
+    font-size:15px;
+    font-weight:600;
 
 }
 
 
 nav a:hover {
 
-    color:#1b5e20;
+    color:#2e7d32;
 
 }
 
@@ -162,7 +187,54 @@ nav a:hover {
     color:#555;
 
 }
+.hero-content {
+    max-width:700px;
+    margin:auto;
+}
 
+
+.hero-buttons {
+    margin-top:30px;
+}
+
+
+.hero-buttons a {
+
+    display:inline-block;
+    padding:14px 30px;
+    margin:10px;
+    background:#2e7d32;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+
+}
+
+
+.hero-buttons a:hover {
+
+    background:#1b5e20;
+
+}
+    .product-btn {
+
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 22px;
+    background:#2e7d32;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:14px;
+
+}
+
+
+.product-btn:hover {
+
+    background:#1b5e20;
+
+}
 
 .hero button {
 
@@ -210,11 +282,40 @@ section {
 
 .info-card {
 
-    width:280px;
-    padding:30px;
-    border-radius:10px;
-    background:#f8f8f8;
+    width:300px;
+    min-height:220px;
+    padding:25px;
+    border-radius:15px;
+    background:white;
     text-align:center;
+    border:1px solid #e0e0e0;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+
+}
+
+
+.info-card:hover {
+
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+
+}
+
+
+.info-card h3 {
+
+    color:#1b5e20;
+    font-size:22px;
+    margin-bottom:15px;
+
+}
+
+
+.info-card p {
+
+    color:#555;
+    line-height:1.6;
 
 }
 
@@ -226,7 +327,85 @@ section {
 
 }
 
+/* MOBILE DESIGN */
 
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+padding:20px;
+
+}
+
+
+.logo{
+
+margin-bottom:15px;
+
+}
+
+
+nav{
+
+text-align:center;
+
+}
+
+
+nav a{
+
+display:block;
+margin:12px 0;
+
+}
+
+
+.hero h1{
+
+font-size:32px;
+
+}
+
+
+.hero p{
+
+font-size:16px;
+
+}
+
+
+.info-grid{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+
+.info-card{
+
+width:90%;
+
+}
+
+
+.section-title{
+
+font-size:26px;
+
+}
+
+
+.hero-buttons a{
+
+display:block;
+margin:15px auto;
+width:80%;
+
+}
+
+}
 </style>
 
 </head>
@@ -291,9 +470,29 @@ Greenleaf Vape Store
 <nav>
 
 <a href="#">Home</a>
-<a href="#about">About</a>
-<a href="#location">Location</a>
-<a href="#contact">Contact</a>
+
+<a href="#disposables">
+Disposables
+</a>
+
+<a href="#eliquids">
+E-Liquids
+</a>
+
+<a href="#closedpods">
+Closed Pod Systems
+</a>
+
+<a href="#openpods">
+Open Pods, Coils & Device Kits
+</a>
+
+<a href="#why">
+Why Choose Us
+</a>
+<a href="#contact">
+Contact
+</a>
 
 </nav>
 
@@ -305,30 +504,247 @@ Greenleaf Vape Store
 <!-- HERO -->
 
 
-<div class="hero">
+<section class="hero">
+
+<div class="hero-content">
 
 <h1>
-Toronto's Greenleaf Vape Store
+Welcome to Greenleaf Vape Store
 </h1>
 
+<p>
+Toronto's trusted vape store
+</p>
 
 <p>
-Visit us at 220 Gerrard St E, Toronto, ON
+📍 220 Gerrard St E, Toronto, ON
 </p>
 
 
-<button>
-Visit Store
-</button>
+<div class="hero-buttons">
 
+<a href="#disposables">
+Explore Products
+</a>
+
+
+<a href="#contact">
+Contact Us
+</a>
 
 </div>
+
+</div>
+
+</section>
 
 
 
 <!-- ABOUT -->
 
+<!-- PRODUCTS -->
 
+
+<section id="disposables">
+
+<h2 class="section-title">
+Disposables
+</h2>
+
+
+<div class="info-card">
+
+<img src="https://via.placeholder.com/250x160"
+alt="Disposable Vapes">
+
+
+<h3>
+Disposable Vapes
+</h3>
+
+
+<p>
+Explore available disposable vape products in-store.
+</p>
+
+
+<a href="#contact" class="product-btn">
+View In Store
+</a>
+
+
+</div>
+
+
+<div class="info-card">
+
+<h3>
+Popular Choices
+</h3>
+
+<p>
+Ask our team about current available selections.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<h3>
+New Arrivals
+</h3>
+
+<p>
+Visit Greenleaf for the latest collections.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<section id="eliquids">
+
+<h2 class="section-title">
+E-Liquids
+</h2>
+
+
+<div class="info-grid">
+
+
+<div class="info-card">
+
+<img src="https://via.placeholder.com/250x160"
+alt="Premium E-Liquids">
+
+<h3>
+Premium E-Liquids
+</h3>
+
+<p>
+Different flavours and options available in-store.
+</p>
+
+</div>
+
+<p>
+Different flavours and options available in-store.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<h3>
+Flavour Selection
+</h3>
+
+<p>
+Ask our staff about available flavours.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<section id="closedpods">
+
+<h2 class="section-title">
+Closed Pod Systems
+</h2>
+
+
+<div class="info-grid">
+
+
+<div class="info-card">
+
+<h3>
+Closed Pod Devices
+</h3>
+
+<p>
+Convenient pod systems and accessories.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<section id="openpods">
+
+<h2 class="section-title">
+Open Pods, Coils & Device Kits
+</h2>
+
+
+<div class="info-grid">
+
+
+<div class="info-card">
+
+<h3>
+Open Pod Systems
+</h3>
+
+<p>
+Devices and replacement options.
+</p>
+
+</div>
+
+
+
+<div class="info-card">
+
+<h3>
+Coils & Accessories
+</h3>
+
+<p>
+Replacement coils and device accessories.
+</p>
+
+</div>
+
+
+
+<div class="info-card">
+
+<h3>
+Device Kits
+</h3>
+
+<p>
+Explore available kits at our Toronto location.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
 <section id="about">
 
 
@@ -454,13 +870,65 @@ Monday - Sunday
 
 </section>
 
+<!-- WHY CHOOSE GREENLEAF -->
 
+<section id="why">
+
+<h2 class="section-title">
+Why Choose Greenleaf?
+</h2>
+
+
+<div class="info-grid">
+
+
+<div class="info-card">
+
+<h3>
+🌿 Local Toronto Store
+</h3>
+
+<p>
+Visit our store at 220 Gerrard St E and get friendly in-store service.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<h3>
+⭐ Customer Service
+</h3>
+
+<p>
+Our team is here to help you with your questions.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<h3>
+📍 Convenient Location
+</h3>
+
+<p>
+Located in Toronto for easy in-store visits.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
 
 
 <!-- CONTACT -->
 
 <section id="contact">
-
 
 <h2 class="section-title">
 Contact Greenleaf
@@ -473,12 +941,44 @@ Contact Greenleaf
 <div class="info-card">
 
 <h3>
-Visit Our Store
+📍 Visit Us
 </h3>
 
 <p>
-220 Gerrard St E<br>
-Toronto, Ontario
+Greenleaf Vape Store
+<br><br>
+220 Gerrard St E
+<br>
+Toronto, ON M5A 2E6
+</p>
+
+
+<br>
+
+
+<a href="https://www.google.com/maps/search/?api=1&query=220+Gerrard+St+E+Toronto+ON+M5A+2E6"
+class="product-btn"
+target="_blank">
+
+Get Directions
+
+</a>
+
+
+</div>
+
+
+
+<div class="info-card">
+
+<h3>
+🕘 Store Hours
+</h3>
+
+<p>
+Monday - Sunday
+<br><br>
+9:00 AM - 10:00 PM
 </p>
 
 </div>
@@ -488,11 +988,11 @@ Toronto, Ontario
 <div class="info-card">
 
 <h3>
-Customer Service
+🌿 Greenleaf
 </h3>
 
 <p>
-For store questions, please visit us during business hours.
+Visit our Toronto store for in-store service and available products.
 </p>
 
 </div>
@@ -504,31 +1004,65 @@ For store questions, please visit us during business hours.
 </section>
 
 
-
-
 <!-- FOOTER -->
 
 <footer style="
 background:#1b5e20;
 color:white;
 text-align:center;
-padding:30px;
+padding:40px 20px;
 ">
 
 
-<h3>
+<h2>
 🌿 Greenleaf Vape Store
-</h3>
+</h2>
 
 
 <p>
-220 Gerrard St E, Toronto, ON M5A 2E6
+220 Gerrard St E
+<br>
+Toronto, ON M5A 2E6
 </p>
 
 
 <p>
-Open Daily: 9:00 AM - 10:00 PM
+🕘 Open Daily: 9:00 AM - 10:00 PM
 </p>
+
+
+<div style="margin-top:20px;">
+
+<a href="#"
+style="
+color:white;
+text-decoration:none;
+margin:10px;
+">
+Home
+</a>
+
+
+<a href="#contact"
+style="
+color:white;
+text-decoration:none;
+margin:10px;
+">
+Contact
+</a>
+
+
+<a href="#why"
+style="
+color:white;
+text-decoration:none;
+margin:10px;
+">
+About
+</a>
+
+</div>
 
 
 <br>
@@ -536,9 +1070,12 @@ Open Daily: 9:00 AM - 10:00 PM
 
 <p style="font-size:13px;">
 
-Must be 19+ to enter.
+19+ Only
 <br>
-© 2026 Greenleaf Vape Store.
+© 2026 Greenleaf Vape Store
+<br>
+All rights reserved.
+
 </p>
 
 
